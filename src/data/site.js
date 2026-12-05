@@ -31,7 +31,7 @@ const site = {
     youtube: "https://www.youtube.com/", // TODO
   },
   socials: [
-    { id: "whatsapp", label: "واتساب", icon: "whatsapp" },
+    { id: "facebook", label: "فيسبوك", icon: "facebook" },
     { id: "instagram", label: "إنستجرام", icon: "instagram" },
     { id: "tiktok", label: "تيك توك", icon: "tiktok" },
     { id: "youtube", label: "يوتيوب", icon: "youtube" },
